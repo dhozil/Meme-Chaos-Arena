@@ -1,39 +1,76 @@
-# Meme Chaos Arena — frontend
+# Meme Chaos Arena — Frontend
 
-React 19 + Vite + TypeScript client for the Meme Chaos Arena contract on GenLayer Studio.
+React 19 + TypeScript + Vite 8 client for the Meme Chaos Arena intelligent contract on GenLayer Studio.
 
-## Run
+See the [root README](../README.md) for the contract surface, consensus rules, architecture, and full deployment guide.
 
-```powershell
+## Requirements
+
+- Node.js 22.12+ and npm. Vite 8 also supports Node 20.19 LTS.
+- A browser wallet on GenLayer Studio (chain `61999`) for writes.
+
+## Development
+
+```bash
 npm install
-copy .env.example .env.local
+cp .env.example .env.local
 npm run dev
 ```
 
-Defaults to the deployed Studio contract. Override with `VITE_CONTRACT_ADDRESS`, `VITE_GENLAYER_NETWORK` and `VITE_GENLAYER_RPC_URL`.
+`.env.example` points at the deployed contract. The app falls back to that address if `VITE_CONTRACT_ADDRESS` is absent.
 
-## Build
+| Variable | Value |
+| --- | --- |
+| `VITE_CONTRACT_ADDRESS` | `0xAaBdD34B69F530d7694AeF0a801B73B5491CbcbE` |
+| `VITE_GENLAYER_NETWORK` | `studionet` |
+| `VITE_GENLAYER_RPC_URL` | `https://studio.genlayer.com/api` |
 
-```powershell
-npm run build
-npm run preview -- --port 4180 --strictPort
-```
+## Scripts
 
-## What is here
+| Command | Purpose |
+| --- | --- |
+| `npm run dev` | Vite development server. |
+| `npm run build` | Type-check and build to `dist/`. |
+| `npm run preview -- --port 4180 --strictPort` | Serve the production build locally. |
+| `npm run lint` | Run `oxlint`. |
 
-- `src/lib/arena.ts` — genlayer-js reads, fee estimation, write pipeline.
-- `src/lib/router.tsx` — path router with direct URLs, back/forward support, document titles and focus management.
-- `src/App.tsx` — app shell, shared state, 60s refresh, connect and write handlers.
-- `src/pages/` — five rooms: landing (`/`), forge (`/forge`), wall (`/wall`), ring (`/ring`), ledger (`/ledger`).
-- `src/components/` — forge, tickets, battle stage, ledger, orb host, toast.
-- `src/index.css` — design tokens and layout; the contract is `DESIGN.md` at the repo root.
+## Routes
 
-Navigation uses real paths, not in-page scroll targets. Unknown paths return to `/`, and the dev/preview server falls back to `index.html` so direct links work.
+| Path | Room |
+| --- | --- |
+| `/` | Landing, orb broadcast, and programme board. |
+| `/forge` | Prompt console and specimen ticket. |
+| `/wall` | Meme tickets, filters, tips, and challenge links. |
+| `/ring` | Battle stage, verdict log, and leaderboard. |
+| `/ledger` | Wallet, transfers, approvals, burns, and allowances. |
 
-## Data budget
+Navigation uses real paths, not in-page scroll targets. The History API router handles direct URLs, back/forward navigation, document titles, and focus management. Unknown paths return to `/`. Vite preview and Vercel serve `index.html` for direct route refreshes.
 
-Studio rate-limits shared RPC traffic. Each refresh does four reads: the arena, the latest 30 tickets, recent battles, and the contract-ranked leaderboard. Polling is 60 seconds. Partial failures keep the last clean snapshot and show a retry banner; total failure shows a dedicated jammed-feed state.
+## Data flow
+
+Each refresh performs four reads: `get_token_info`, the latest 30 memes, recent battles, and the contract-ranked leaderboard. Polling runs every 60 seconds while the tab is visible and no transaction is active.
+
+Partial failures keep the last clean snapshot and show a retry banner. Total failure shows the dedicated jammed-feed state. The local leaderboard fallback uses the loaded wall tickets and runs only when the contract-ranked read fails.
 
 ## Writes
 
-All writes estimate fees first via `estimateTransactionFeesForWrite`, then sign through the injected EIP-1193 wallet. LLM-backed writes (`forge_meme`, `battle`) take one to four minutes to finalize, and the UI reports success only after a successful finalized receipt. The transaction rail exposes four honest stages: estimating, signing, consensus, done.
+All writes estimate fees first with `estimateTransactionFeesForWrite`, then sign through the injected EIP-1193 wallet. LLM-backed writes (`forge_meme` and `battle`) can take several minutes to finalize; success is shown only after a successful finalized receipt.
+
+The transaction rail exposes four honest stages: `estimating → signing → consensus → done`.
+
+## Structure
+
+| Path | Responsibility |
+| --- | --- |
+| `src/lib/arena.ts` | Contract reads, receipt parsing, fee estimation, and the write pipeline. |
+| `src/lib/router.tsx` | History API router, titles, focus management, and link handling. |
+| `src/App.tsx` | App shell, shared state, refresh loop, wallet connect, and write handlers. |
+| `src/pages/` | The five rooms. |
+| `src/components/` | Forge, tickets, battle stage, ledger controls, orb host, and toast. |
+| `src/index.css` | Theme tokens, layout, motion, and responsive rules. |
+
+## Deploy
+
+Use Vercel with the repository root directory set to `frontend`, framework preset Vite, build command `npm run build`, and output directory `dist`. Add the three environment variables above to Production and Preview, then redeploy after changes because Vite embeds them at build time.
+
+`vercel.json` rewrites unknown paths to `index.html` so `/forge`, `/wall`, `/ring`, and `/ledger` survive a direct refresh.
