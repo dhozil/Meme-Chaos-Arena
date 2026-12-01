@@ -1,0 +1,486 @@
+{
+  "contract": "0xAaBdD34B69F530d7694AeF0a801B73B5491CbcbE",
+  "network": "studionet",
+  "accounts": {
+    "deployer": "0x3958A649b41cd7C8561F4233cC0F5b0469Bc98E0",
+    "player": "0x0Eb9431eDdbF170d2224F4f9E47D4DD68b6c44bc",
+    "third": "0x99bF44395CaC814E671ADFF8b69d968Fac4e5Db3"
+  },
+  "steps": [
+    {
+      "name": "token_info_initial",
+      "value": {
+        "battle_count": 0,
+        "burned_total": "0",
+        "meme_count": 1,
+        "name": "Meme Chaos Arena",
+        "owner": "0x3958A649b41cd7C8561F4233cC0F5b0469Bc98E0",
+        "symbol": "CHAOS",
+        "total_supply": "221"
+      }
+    },
+    {
+      "name": "balances_initial",
+      "value": {
+        "deployer": "221",
+        "player": "0"
+      }
+    },
+    {
+      "name": "token_info_after_forge",
+      "value": {
+        "battle_count": 0,
+        "burned_total": "0",
+        "meme_count": 2,
+        "name": "Meme Chaos Arena",
+        "owner": "0x3958A649b41cd7C8561F4233cC0F5b0469Bc98E0",
+        "symbol": "CHAOS",
+        "total_supply": "430"
+      }
+    },
+    {
+      "name": "memes_after_forge",
+      "value": [
+        {
+          "aura": 78,
+          "battles": 0,
+          "caption": "Bills 2000 crumbs for a 3-minute deposition, then poops on the evidence.",
+          "chaos": 62,
+          "created_at": "2026-12-01T06:41:06.388007Z",
+          "creator": "0x0Eb9431eDdbF170d2224F4f9E47D4DD68b6c44bc",
+          "emoji": "\ud83d\udd4a\ufe0f",
+          "id": "m2",
+          "lore": "This pigeon won a landmark case by cooing objections until the judge paid in rye. Now he only accepts retainers in stale bagels from the firm\u2019s roof vents.",
+          "losses": 0,
+          "minted": "209",
+          "name": "Breadcrumb Barrister",
+          "power": 72,
+          "prompt": "a pigeon who is a corporate lawyer and bills in breadcrumbs",
+          "ticker": "CRUMB",
+          "tips": "0",
+          "vibe": "corporate",
+          "wins": 0
+        },
+        {
+          "aura": 83,
+          "battles": 0,
+          "caption": "Diversified across 47 dumpsters. Somehow still beating the market.",
+          "chaos": 76,
+          "created_at": "2026-12-01T06:30:33.108829Z",
+          "creator": "0x3958A649b41cd7C8561F4233cC0F5b0469Bc98E0",
+          "emoji": "\ud83e\udd9d",
+          "id": "m1",
+          "lore": "He shorted the moon after finding a suspicious acorn in the quarterly report. His tiny fund accepts payment in shiny bottle caps and insider gossip from pigeons.",
+          "losses": 0,
+          "minted": "221",
+          "name": "Trash Street Capital",
+          "power": 80,
+          "prompt": "a raccoon running a tiny hedge fund",
+          "ticker": "TRSH",
+          "tips": "0",
+          "vibe": "corporate",
+          "wins": 0
+        }
+      ]
+    },
+    {
+      "name": "meme_ids",
+      "value": {
+        "deployer_meme": "m1",
+        "player_meme": "m2"
+      }
+    },
+    {
+      "name": "balances_after_transfer",
+      "value": {
+        "deployer": "211",
+        "player": "219"
+      }
+    },
+    {
+      "name": "allowance_after_approve",
+      "value": "50"
+    },
+    {
+      "name": "allowance_after_transfer_from",
+      "value": {
+        "allowance": "45",
+        "third_balance": "5"
+      }
+    },
+    {
+      "name": "meme_after_tip",
+      "value": {
+        "aura": 83,
+        "battles": 0,
+        "caption": "Diversified across 47 dumpsters. Somehow still beating the market.",
+        "chaos": 76,
+        "created_at": "2026-12-01T06:30:33.108829Z",
+        "creator": "0x3958A649b41cd7C8561F4233cC0F5b0469Bc98E0",
+        "emoji": "\ud83e\udd9d",
+        "id": "m1",
+        "lore": "He shorted the moon after finding a suspicious acorn in the quarterly report. His tiny fund accepts payment in shiny bottle caps and insider gossip from pigeons.",
+        "losses": 0,
+        "minted": "221",
+        "name": "Trash Street Capital",
+        "power": 80,
+        "prompt": "a raccoon running a tiny hedge fund",
+        "ticker": "TRSH",
+        "tips": "7",
+        "vibe": "corporate",
+        "wins": 0
+      }
+    },
+    {
+      "name": "token_info_after_burn",
+      "value": {
+        "battle_count": 0,
+        "burned_total": "3",
+        "meme_count": 2,
+        "name": "Meme Chaos Arena",
+        "owner": "0x3958A649b41cd7C8561F4233cC0F5b0469Bc98E0",
+        "symbol": "CHAOS",
+        "total_supply": "427"
+      }
+    },
+    {
+      "name": "arena_allowance",
+      "value": "20"
+    },
+    {
+      "name": "battles",
+      "value": [
+        {
+          "attacker": "0x3958A649b41cd7C8561F4233cC0F5b0469Bc98E0",
+          "attacker_meme": "m1",
+          "burned": "1",
+          "created_at": "2026-12-01T06:47:20.918837Z",
+          "defender": "0x0Eb9431eDdbF170d2224F4f9E47D4DD68b6c44bc",
+          "defender_meme": "m2",
+          "id": "b1",
+          "payout": "19",
+          "pot": "20",
+          "roast": "Breadcrumb Barrister bills 2000 crumbs an hour, but the 'poops on the evidence' punchline is the weakest exhibit in a case that was already stale as week-old rye.",
+          "score_a": 82,
+          "score_b": 74,
+          "stake": "10",
+          "winner": "A",
+          "winner_meme": "m1"
+        }
+      ]
+    },
+    {
+      "name": "arena_allowance_after_battle",
+      "value": "10"
+    },
+    {
+      "name": "token_info_after_battle",
+      "value": {
+        "battle_count": 1,
+        "burned_total": "4",
+        "meme_count": 2,
+        "name": "Meme Chaos Arena",
+        "owner": "0x3958A649b41cd7C8561F4233cC0F5b0469Bc98E0",
+        "symbol": "CHAOS",
+        "total_supply": "426"
+      }
+    },
+    {
+      "name": "balances_after_battle",
+      "value": {
+        "deployer": 222,
+        "player": 199,
+        "third": 5
+      }
+    },
+    {
+      "name": "get_meme_m1",
+      "value": {
+        "aura": 83,
+        "battles": 1,
+        "caption": "Diversified across 47 dumpsters. Somehow still beating the market.",
+        "chaos": 76,
+        "created_at": "2026-12-01T06:30:33.108829Z",
+        "creator": "0x3958A649b41cd7C8561F4233cC0F5b0469Bc98E0",
+        "emoji": "\ud83e\udd9d",
+        "id": "m1",
+        "lore": "He shorted the moon after finding a suspicious acorn in the quarterly report. His tiny fund accepts payment in shiny bottle caps and insider gossip from pigeons.",
+        "losses": 0,
+        "minted": "221",
+        "name": "Trash Street Capital",
+        "power": 80,
+        "prompt": "a raccoon running a tiny hedge fund",
+        "ticker": "TRSH",
+        "tips": "7",
+        "vibe": "corporate",
+        "wins": 1
+      }
+    },
+    {
+      "name": "get_memes_0_5",
+      "value": [
+        {
+          "aura": 78,
+          "battles": 1,
+          "caption": "Bills 2000 crumbs for a 3-minute deposition, then poops on the evidence.",
+          "chaos": 62,
+          "created_at": "2026-12-01T06:41:06.388007Z",
+          "creator": "0x0Eb9431eDdbF170d2224F4f9E47D4DD68b6c44bc",
+          "emoji": "\ud83d\udd4a\ufe0f",
+          "id": "m2",
+          "lore": "This pigeon won a landmark case by cooing objections until the judge paid in rye. Now he only accepts retainers in stale bagels from the firm\u2019s roof vents.",
+          "losses": 1,
+          "minted": "209",
+          "name": "Breadcrumb Barrister",
+          "power": 72,
+          "prompt": "a pigeon who is a corporate lawyer and bills in breadcrumbs",
+          "ticker": "CRUMB",
+          "tips": "0",
+          "vibe": "corporate",
+          "wins": 0
+        },
+        {
+          "aura": 83,
+          "battles": 1,
+          "caption": "Diversified across 47 dumpsters. Somehow still beating the market.",
+          "chaos": 76,
+          "created_at": "2026-12-01T06:30:33.108829Z",
+          "creator": "0x3958A649b41cd7C8561F4233cC0F5b0469Bc98E0",
+          "emoji": "\ud83e\udd9d",
+          "id": "m1",
+          "lore": "He shorted the moon after finding a suspicious acorn in the quarterly report. His tiny fund accepts payment in shiny bottle caps and insider gossip from pigeons.",
+          "losses": 0,
+          "minted": "221",
+          "name": "Trash Street Capital",
+          "power": 80,
+          "prompt": "a raccoon running a tiny hedge fund",
+          "ticker": "TRSH",
+          "tips": "7",
+          "vibe": "corporate",
+          "wins": 1
+        }
+      ]
+    },
+    {
+      "name": "get_memes_by_creator_deployer",
+      "value": [
+        {
+          "aura": 83,
+          "battles": 1,
+          "caption": "Diversified across 47 dumpsters. Somehow still beating the market.",
+          "chaos": 76,
+          "created_at": "2026-12-01T06:30:33.108829Z",
+          "creator": "0x3958A649b41cd7C8561F4233cC0F5b0469Bc98E0",
+          "emoji": "\ud83e\udd9d",
+          "id": "m1",
+          "lore": "He shorted the moon after finding a suspicious acorn in the quarterly report. His tiny fund accepts payment in shiny bottle caps and insider gossip from pigeons.",
+          "losses": 0,
+          "minted": "221",
+          "name": "Trash Street Capital",
+          "power": 80,
+          "prompt": "a raccoon running a tiny hedge fund",
+          "ticker": "TRSH",
+          "tips": "7",
+          "vibe": "corporate",
+          "wins": 1
+        }
+      ]
+    },
+    {
+      "name": "get_leaderboard",
+      "value": [
+        {
+          "aura": 83,
+          "battles": 1,
+          "caption": "Diversified across 47 dumpsters. Somehow still beating the market.",
+          "chaos": 76,
+          "created_at": "2026-12-01T06:30:33.108829Z",
+          "creator": "0x3958A649b41cd7C8561F4233cC0F5b0469Bc98E0",
+          "emoji": "\ud83e\udd9d",
+          "id": "m1",
+          "lore": "He shorted the moon after finding a suspicious acorn in the quarterly report. His tiny fund accepts payment in shiny bottle caps and insider gossip from pigeons.",
+          "losses": 0,
+          "minted": "221",
+          "name": "Trash Street Capital",
+          "power": 80,
+          "prompt": "a raccoon running a tiny hedge fund",
+          "score": 221,
+          "ticker": "TRSH",
+          "tips": "7",
+          "vibe": "corporate",
+          "wins": 1
+        },
+        {
+          "aura": 78,
+          "battles": 1,
+          "caption": "Bills 2000 crumbs for a 3-minute deposition, then poops on the evidence.",
+          "chaos": 62,
+          "created_at": "2026-12-01T06:41:06.388007Z",
+          "creator": "0x0Eb9431eDdbF170d2224F4f9E47D4DD68b6c44bc",
+          "emoji": "\ud83d\udd4a\ufe0f",
+          "id": "m2",
+          "lore": "This pigeon won a landmark case by cooing objections until the judge paid in rye. Now he only accepts retainers in stale bagels from the firm\u2019s roof vents.",
+          "losses": 1,
+          "minted": "209",
+          "name": "Breadcrumb Barrister",
+          "power": 72,
+          "prompt": "a pigeon who is a corporate lawyer and bills in breadcrumbs",
+          "score": 89,
+          "ticker": "CRUMB",
+          "tips": "0",
+          "vibe": "corporate",
+          "wins": 0
+        }
+      ]
+    },
+    {
+      "name": "get_battle",
+      "value": {
+        "attacker": "0x3958A649b41cd7C8561F4233cC0F5b0469Bc98E0",
+        "attacker_meme": "m1",
+        "burned": "1",
+        "created_at": "2026-12-01T06:47:20.918837Z",
+        "defender": "0x0Eb9431eDdbF170d2224F4f9E47D4DD68b6c44bc",
+        "defender_meme": "m2",
+        "id": "b1",
+        "payout": "19",
+        "pot": "20",
+        "roast": "Breadcrumb Barrister bills 2000 crumbs an hour, but the 'poops on the evidence' punchline is the weakest exhibit in a case that was already stale as week-old rye.",
+        "score_a": 82,
+        "score_b": 74,
+        "stake": "10",
+        "winner": "A",
+        "winner_meme": "m1"
+      }
+    },
+    {
+      "name": "get_recent_battles",
+      "value": [
+        {
+          "attacker": "0x3958A649b41cd7C8561F4233cC0F5b0469Bc98E0",
+          "attacker_meme": "m1",
+          "burned": "1",
+          "created_at": "2026-12-01T06:47:20.918837Z",
+          "defender": "0x0Eb9431eDdbF170d2224F4f9E47D4DD68b6c44bc",
+          "defender_meme": "m2",
+          "id": "b1",
+          "payout": "19",
+          "pot": "20",
+          "roast": "Breadcrumb Barrister bills 2000 crumbs an hour, but the 'poops on the evidence' punchline is the weakest exhibit in a case that was already stale as week-old rye.",
+          "score_a": 82,
+          "score_b": 74,
+          "stake": "10",
+          "winner": "A",
+          "winner_meme": "m1"
+        }
+      ]
+    },
+    {
+      "name": "get_meme_count",
+      "value": 2
+    },
+    {
+      "name": "get_battle_count",
+      "value": 1
+    },
+    {
+      "name": "get_token_info_final",
+      "value": {
+        "battle_count": 1,
+        "burned_total": "4",
+        "meme_count": 2,
+        "name": "Meme Chaos Arena",
+        "owner": "0x3958A649b41cd7C8561F4233cC0F5b0469Bc98E0",
+        "symbol": "CHAOS",
+        "total_supply": "426"
+      }
+    },
+    {
+      "name": "balance_of_deployer",
+      "value": "222"
+    },
+    {
+      "name": "balance_of_player",
+      "value": "199"
+    },
+    {
+      "name": "balance_of_third",
+      "value": "5"
+    },
+    {
+      "name": "allowance_owner_player",
+      "value": "45"
+    },
+    {
+      "name": "allowance_player_arena",
+      "value": "10"
+    }
+  ],
+  "transactions": [
+    {
+      "label": "forge_player_meme",
+      "tx": "0x47a6ee939d9c2194c48934e90172a30894c31db5ff148469978794c67be18698",
+      "status": null,
+      "status_name": null,
+      "execution": "FINISHED_WITH_RETURN",
+      "result_name": "MAJORITY_AGREE"
+    },
+    {
+      "label": "transfer_10",
+      "tx": "0x97d5256d7d7cc312febb9b97318d6bbe8069ef0c3dd2e44157d2932b3fe6d881",
+      "status": null,
+      "status_name": null,
+      "execution": "FINISHED_WITH_RETURN",
+      "result_name": "MAJORITY_AGREE"
+    },
+    {
+      "label": "approve_50",
+      "tx": "0xc5f058e4e2aff1e877dd44da6ea2c147f2db59cf729bb87508b6b55210e6e85f",
+      "status": null,
+      "status_name": null,
+      "execution": "FINISHED_WITH_RETURN",
+      "result_name": "MAJORITY_AGREE"
+    },
+    {
+      "label": "transfer_from_5",
+      "tx": "0x6641853f7b1367d77fa1b185ed6367e5cfdae1ed36e8cdb10da961239bbf89c3",
+      "status": null,
+      "status_name": null,
+      "execution": "FINISHED_WITH_RETURN",
+      "result_name": "MAJORITY_AGREE"
+    },
+    {
+      "label": "tip_meme_7",
+      "tx": "0xbc1d6d4e52a545e18dc9873632d39ff083aaf579ec5ec331dca3d75286e8d49c",
+      "status": null,
+      "status_name": null,
+      "execution": "FINISHED_WITH_RETURN",
+      "result_name": "MAJORITY_AGREE"
+    },
+    {
+      "label": "burn_3",
+      "tx": "0x388e7fa4e110759587b1f41a98a428b6f99fbb20fa4bd0c738b81596fc0a56e5",
+      "status": null,
+      "status_name": null,
+      "execution": "FINISHED_WITH_RETURN",
+      "result_name": "MAJORITY_AGREE"
+    },
+    {
+      "label": "arm_arena_allowance",
+      "tx": "0x843c97f95a2494330696daa432938b959087702795863fc717089ec6985754ce",
+      "status": null,
+      "status_name": null,
+      "execution": "FINISHED_WITH_RETURN",
+      "result_name": "MAJORITY_AGREE"
+    },
+    {
+      "label": "battle_m1_vs_m2",
+      "tx": "0x18ac630e0dbf90604ac9970a8156e8dcce5ece89eca40892630c9100b88d6ddd",
+      "status": null,
+      "status_name": null,
+      "execution": "FINISHED_WITH_RETURN",
+      "result_name": "MAJORITY_AGREE"
+    }
+  ],
+  "battle_id": "b1"
+}
