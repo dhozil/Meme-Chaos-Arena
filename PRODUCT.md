@@ -41,7 +41,7 @@ The name is Meme Chaos Arena, the ticker is CHAOS, and the host is Orb-9000. The
 - Deployment: `deployment/deployment.json` records contract `0xAaBdD34B69F530d7694AeF0a801B73B5491CbcbE` on StudioNet, deploy tx `0x182aefdeb38aa62a218cd864ab972420da421883b15389185b22d61bdbfe86ba`.
 - End-to-end evidence: `deployment/onchain-test-report.json` covers all 18 contract methods, including arena allowance depletion and fund conservation; the test script exits cleanly.
 - Live state at the time of this record: 2 memes, 1 battle, 426 CHAOS supply, 4 burned.
-- Explorer: https://genlayer-explorer.vercel.app/address/0xAaBdD34B69F530d7694AeF0a801B73B5491CbcbE
+- Explorer: https://explorer-studio.genlayer.com/address/0xAaBdD34B69F530d7694AeF0a801B73B5491CbcbE
 - Absent: audits, testimonials, benchmarks, token sale, mainnet deployment. Do not invent them.
 
 ## Product Principles

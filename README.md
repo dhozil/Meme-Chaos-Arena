@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <a href="https://genlayer-explorer.vercel.app/address/0xAaBdD34B69F530d7694AeF0a801B73B5491CbcbE"><img alt="Contract on GenLayer Studio" src="https://img.shields.io/badge/contract-0xAaBd...bcbE-D7FF3F?style=flat-square&labelColor=0B0B0F"></a>
+  <a href="https://explorer-studio.genlayer.com/address/0xAaBdD34B69F530d7694AeF0a801B73B5491CbcbE"><img alt="Contract on GenLayer Studio" src="https://img.shields.io/badge/contract-0xAaBd...bcbE-D7FF3F?style=flat-square&labelColor=0B0B0F"></a>
   <img alt="GenLayer Studio" src="https://img.shields.io/badge/network-Studionet-4CE0E8?style=flat-square&labelColor=0B0B0F">
   <img alt="Chain 61999" src="https://img.shields.io/badge/chain-61999-FF5C4D?style=flat-square&labelColor=0B0B0F">
   <img alt="React 19" src="https://img.shields.io/badge/React-19-F4EFE4?style=flat-square&labelColor=0B0B0F">
@@ -72,7 +72,7 @@ The browser never talks to an LLM directly. Reads and writes go through Studio; 
 
 ## Contract
 
-- **Address:** [`0xAaBdD34B69F530d7694AeF0a801B73B5491CbcbE`](https://genlayer-explorer.vercel.app/address/0xAaBdD34B69F530d7694AeF0a801B73B5491CbcbE)
+- **Address:** [`0xAaBdD34B69F530d7694AeF0a801B73B5491CbcbE`](https://explorer-studio.genlayer.com/address/0xAaBdD34B69F530d7694AeF0a801B73B5491CbcbE)
 - **Network:** GenLayer Studio, chain `61999`
 - **Runner:** pinned `py-genlayer` image, no floating alias
 

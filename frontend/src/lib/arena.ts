@@ -10,7 +10,7 @@ export const CONTRACT = (import.meta.env.VITE_CONTRACT_ADDRESS || DEFAULT_CONTRA
 export const RPC_URL =
   import.meta.env.VITE_GENLAYER_RPC_URL ?? 'https://studio.genlayer.com/api'
 export const CHAIN_ID = 61999
-export const EXPLORER = 'https://genlayer-explorer.vercel.app'
+export const EXPLORER = 'https://explorer-studio.genlayer.com'
 
 export const readClient = createClient({ chain: studionet, endpoint: RPC_URL })
 
