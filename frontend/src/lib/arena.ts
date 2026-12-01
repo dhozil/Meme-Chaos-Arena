@@ -4,7 +4,9 @@ import { CalldataAddress } from 'genlayer-js/types'
 import { hexToBytes, type Address } from 'viem'
 import type { Battle, Meme, TokenInfo } from '../types'
 
-export const CONTRACT = (import.meta.env.VITE_CONTRACT_ADDRESS ?? '').trim() as Address
+const DEFAULT_CONTRACT = '0xAaBdD34B69F530d7694AeF0a801B73B5491CbcbE'
+
+export const CONTRACT = (import.meta.env.VITE_CONTRACT_ADDRESS || DEFAULT_CONTRACT).trim() as Address
 export const RPC_URL =
   import.meta.env.VITE_GENLAYER_RPC_URL ?? 'https://studio.genlayer.com/api'
 export const CHAIN_ID = 61999
